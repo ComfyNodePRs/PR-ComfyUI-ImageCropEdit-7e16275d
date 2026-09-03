@@ -1,19 +1,21 @@
-name: Publish to ComfyUI Registry
+name: Publish to Comfy registry
 
 on:
-  push:
-    tags:
-      - "v*"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "pyproject.toml"
 
 jobs:
-  publish:
+  publish-node:
+    name: Publish Custom Node to registry
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Check out code
         uses: actions/checkout@v4
-
-      - name: Publish node
-        uses: Comfy-Org/publish-node-action@v1
+      - name: Publish Custom Node
+        uses: Comfy-Org/publish-node-action@main
         with:
-          registry-token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
+          personal_access_token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
