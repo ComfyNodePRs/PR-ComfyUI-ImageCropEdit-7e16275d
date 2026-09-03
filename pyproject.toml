@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-image-crop-edit"
+description = "Visual free crop and horizontal straighten rotate node for ComfyUI."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/Luna-visual/ComfyUI-ImageCropEdit"
+Documentation = "https://github.com/Luna-visual/ComfyUI-ImageCropEdit#readme"
+"Bug Tracker" = "https://github.com/Luna-visual/ComfyUI-ImageCropEdit/issues"
+
+[tool.comfy]
+PublisherId = "lunavisual"
+DisplayName = "Image Crop Edit"
+Icon = ""
